@@ -1,6 +1,9 @@
 {
   "name": "Testival",
   "image": "mcr.microsoft.com/devcontainers/jekyll:2-bullseye",
+  "containerEnv": {
+    "BUNDLE_PATH": "/home/vscode/.bundle"
+  },
   "postCreateCommand": "bundle install && curl -fsSL https://claude.ai/install.sh | bash",
   "forwardPorts": [4000]
 }
